@@ -1,13 +1,20 @@
 <h1 align="center">Hi, I'm Thuy 👋</h1>
 <p align="center">
-  <b>Final-year AI student @ FPT University</b> · MLOps & ML deployment on AWS · Aspiring AI/Cloud Engineer
+  <b>Final-year AI student @ FPT University</b> · AI agents, MCP & LLMOps on AWS · Aspiring AI Engineer
 </p>
 
 ## 🧑‍💻 About me
 
 - 🎓 Final-year **Artificial Intelligence** student at **FPT University**, Ho Chi Minh City
-- ☁️ Interested in **MLOps** and taking ML models from notebook to production on **AWS**
-- 🎯 Looking for **AI / Cloud Engineer** internship and junior opportunities
+- 🤖 Focused on **AI agents**: tool use with **MCP**, **Agent Skills**, and **evals** that keep agents reliable
+- ☁️ Building on **AWS** (serverless, Bedrock) with a production mindset: CI/CD, tracing, cost control
+- 🎯 Looking for **AI Engineer** internship and junior opportunities
+
+## 🔭 Currently building
+
+- [ ] **Vietnamese MCP server + Agent Skill**: exposing Vietnamese data as tools for AI agents
+- [ ] **AUREL customer-service agent**: booking & menu assistant with MCP tools, human-in-the-loop and guardrails, on AWS
+- [ ] **Agent eval harness**: regression tests, LLM-as-judge and cost/latency tracking in CI
 
 ## 🛠 Tech stack
 
@@ -16,6 +23,7 @@
 | **AI / Data** | Python · scikit-learn · Pandas · Jupyter · Generative AI |
 | **Cloud** | AWS (Lambda, API Gateway, DynamoDB, S3, Cognito, SES, Amplify) · AWS SAM / CloudFormation |
 | **Web** | TypeScript · Next.js · React · Tailwind CSS |
+| **Learning now** | MCP · Agent Skills · LangGraph · Amazon Bedrock · LLM evals |
 
 ## 🚀 Featured project
 
