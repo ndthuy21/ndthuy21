@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Thuy 👋</h1>
+<p align="center">
+  <b>Final-year AI student @ FPT University</b> · MLOps & ML deployment on AWS · Aspiring AI/Cloud Engineer
+</p>
 
-<!--
-**ndthuy21/ndthuy21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🧑‍💻 About me
 
-Here are some ideas to get you started:
+- 🎓 Final-year **Artificial Intelligence** student at **FPT University**, Ho Chi Minh City
+- ☁️ Interested in **MLOps** and taking ML models from notebook to production on **AWS**
+- 🎯 Looking for **AI / Cloud Engineer** internship and junior opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech stack
+
+| Area | Tools |
+|---|---|
+| **AI / Data** | Python · scikit-learn · Pandas · Jupyter · Generative AI |
+| **Cloud** | AWS (Lambda, API Gateway, DynamoDB, S3, Cognito, SES, Amplify) · AWS SAM / CloudFormation |
+| **Web** | TypeScript · Next.js · React · Tailwind CSS |
+
+## 🚀 Featured project
+
+### [AUREL · Dining & Wine](https://github.com/ndthuy21/aurel-restaurant)
+Full-stack restaurant website with menu search, table booking and an admin dashboard, on a **serverless AWS backend**.
+
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, deployed on AWS Amplify
+- **Backend:** API Gateway + Lambda, DynamoDB transactions for bookings, S3 presigned uploads, Cognito admin auth, SES email
+- **Infra & quality:** AWS SAM / CloudFormation, type checks, tests and smoke tests
+
+## 📜 Certifications
+
+| Certification | Issuer | Year |
+|---|---|---|
+| Generative AI Software Engineering Specialization | Vanderbilt University | 2026 |
+| Full Stack Application Development Capstone Project | IBM | 2026 |
+| IBM AI Developer Professional Certificate | IBM | 2026 |
+| IBM Introduction to Machine Learning Specialization | IBM | 2026 |
+| Software Development Lifecycle Specialization | University of Minnesota | 2026 |
+| IBM Data Science Professional Certificate | IBM | 2025 |
+| Ethics in the Age of AI Specialization | LearnQuest | 2025 |
+| AI Foundations for Everyone Specialization | IBM | 2025 |
+
+## 📫 Contact
+
+- LinkedIn: [linkedin.com/in/ndthuy21](https://www.linkedin.com/in/ndthuy21/)
+- Email: ndthuy21092005@gmail.com
+
+<p align="center"><i>Open to collaboration and internship opportunities. Feel free to reach out!</i></p>
